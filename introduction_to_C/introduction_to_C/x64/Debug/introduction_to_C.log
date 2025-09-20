@@ -1,0 +1,3 @@
+﻿  main.c
+C:\Users\Ngoc Thanh\source\repos\C_programming_languages\introduction_to_C\introduction_to_C\main.c(17,9): warning C4244: 'function': conversion from 'time_t' to 'unsigned int', possible loss of data
+  introduction_to_C.vcxproj -> C:\Users\Ngoc Thanh\source\repos\C_programming_languages\introduction_to_C\x64\Debug\introduction_to_C.exe
